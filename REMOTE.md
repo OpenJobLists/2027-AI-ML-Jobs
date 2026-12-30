@@ -1,14 +1,14 @@
 # 2027 US AI & Machine Learning Jobs & Internships: Remote (US)
 
 <p align="center">
-  <img src="https://img.shields.io/badge/38%20US%20Jobs-2563EB?style=for-the-badge" alt="38 US Jobs">
+  <img src="https://img.shields.io/badge/40%20US%20Jobs-2563EB?style=for-the-badge" alt="40 US Jobs">
   <img src="https://img.shields.io/badge/Updated-2026--12--30-10B981?style=for-the-badge" alt="Updated 2026-12-30">
   <a href="https://corebox.fyi/go/job-autofill?s=2027-AI-ML-Jobs&utm_source=github&utm_medium=subpage_badge&utm_campaign=2027-AI-ML-Jobs&utm_content=remote">
     <img src="https://img.shields.io/badge/Chrome%20Extension-1--Click%20Autofill%20%26%20ATS%20Match-0B2299?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Job Autofill Chrome Extension">
   </a>
 </p>
 
-[Back to 2027 US AI & Machine Learning Jobs & Internships](README.md) · [Closed & Archived](ARCHIVE.md) · [All OpenJobLists Lists](https://github.com/OpenJobLists) · *Last synced: 2026-12-30 18:25 UTC*
+[Back to 2027 US AI & Machine Learning Jobs & Internships](README.md) · [Closed & Archived](ARCHIVE.md) · [All OpenJobLists Lists](https://github.com/OpenJobLists) · *Last synced: 2026-12-30 18:34 UTC*
 
 ---
 
@@ -26,12 +26,14 @@
 | <a href="https://plaid.com"><strong>Plaid</strong></a> | Technical Sourcer - Data Science/Machine Learning | Remote, US | $110k–$150k | <a href="https://jobs.ashbyhq.com/plaid/a4957047-cdb0-4cfc-86f4-635c8bfcf764/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 29d |
 | <strong>Augmodo</strong> | Computer Vision Engineer – Edge & Pipeline | United States (Remote) | - | <a href="https://jobs.ashbyhq.com/augmodo/1449233a-f9e9-4648-81cd-cafcdef221a8/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 31d |
 | <strong>Augmodo</strong> | Computer Vision Engineer – Features & Products | United States (Remote) | - | <a href="https://jobs.ashbyhq.com/augmodo/879425ea-4e62-43f5-a33a-26daf4645df8/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 31d |
+| <strong>3Y Health</strong> | Full Stack AI Engineer | Remote, Georgia | - | <a href="https://jobs.ashbyhq.com/3y-health/675bd784-491e-4bec-b4c3-a596cfab3932/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 35d |
 | <strong>Meridianlink</strong> | UX Design | Remote, US | $75k–$135k | <a href="https://jobs.ashbyhq.com/meridianlink/25dcf2ca-aa47-404e-8f68-b6755c86f4bf/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 36d |
 | <a href="https://openai.com"><strong>OpenAI</strong></a> | Applied AI Engineer, Mid-Market Enterprise | San Francisco, CA +2 (Remote) | $211k–$278k | <a href="https://jobs.ashbyhq.com/openai/1af2996f-046c-466f-bf35-4b13da116af4/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 36d |
 | <strong>Meridianlink</strong> | Forward Deployed AI Engineer | Remote, US | $115k–$230k | <a href="https://jobs.ashbyhq.com/meridianlink/a16eea89-1e97-4b61-8fbf-4ffa97ac32c7/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 37d |
 | <strong>Meridianlink</strong> | Product Adoption Manager | Remote, US | $95k–$148k | <a href="https://jobs.ashbyhq.com/meridianlink/6b69b171-89e8-4e34-afca-d623a8137a60/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 39d |
 | <strong>Meridianlink</strong> | Director, Software Engineering - Consumer Portal | Remote, US | $168k–$262k | <a href="https://jobs.ashbyhq.com/meridianlink/b81d3423-bb51-4e88-99ec-18fab781c8c1/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 40d |
 | <strong>Opusclip</strong> | AI Research Intern | Mountain View, CA (Remote) | $25–$28/hr | <a href="https://jobs.ashbyhq.com/opusclip/1966160d-8b4a-40f8-96c5-39a6d81122c2/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 40d |
+| <strong>Robust Ai</strong> | Sr. Deployment Engineer | San Carlos, CA (Remote) | - | <a href="https://jobs.lever.co/robust-ai/1acb976a-f7cc-4644-a814-fa7b98280964"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 40d |
 | <strong>Deepgram</strong> | Research Staff, LLMs | Remote, US +2 | $149k–$338k | <a href="https://jobs.ashbyhq.com/Deepgram/39c2b79b-0269-4711-9354-be5ccf747a98/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 45d |
 | <a href="https://openai.com"><strong>OpenAI</strong></a> | Applied Scientist, Product Policy Research & Measurement | San Francisco, CA +1 (Remote) | $347k–$385k | <a href="https://jobs.ashbyhq.com/openai/73875295-889e-4373-b20f-654e85c66ba4/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 46d |
 | <strong>Adaption</strong> | Research Scientist | United States +1 (Remote) | - | <a href="https://jobs.ashbyhq.com/adaption/5635dd7e-a0ca-414d-b738-71500502dba9/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 49d |
